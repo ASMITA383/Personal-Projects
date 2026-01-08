@@ -1,0 +1,50 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+.loginform {
+  padding: 20px;
+  position: relative;
+  top: 50px;
+  left: 400px;
+  background-color: rgb(240, 238, 236);
+  height: 370px;
+  width: 550px;
+  border-radius: 20px;
+}
+.login-header {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 25px;
+  color: rgb(27, 45, 78);
+}
+.login-input,
+.login-label {
+  display: block;
+}
+
+.login-label,
+.login-input,
+.login-select {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 5px;
+  margin: 5px;
+  top: 30px;
+  border-radius: 10px;
+  font-size: 21px;
+  height: 40px;
+  width: 400px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.loginbtn {
+  position: relative;
+  top: 5px;
+  height: 40px;
+  width: 80px;
+  font-size: 20px;
+  color: white;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: rgb(39, 95, 133);
+  cursor: pointer;
+}
