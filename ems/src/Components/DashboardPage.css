@@ -1,0 +1,24 @@
+.dashboard-header-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
+}
+.filter-container {
+  display: flex;
+  gap: 15px;
+  margin: 20px 8px;
+  font-size: 10px;
+}
+
+.filter-container .add-form-label,
+.filter-container .add-form-input,
+.filter-container .add-form-select {
+  margin-left: 8px;
+}
+
+.summary-card {
+  margin-left: 8px;
+}
+.summary-card p {
+  margin-left: 16px;
+}

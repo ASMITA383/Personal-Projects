@@ -3,6 +3,7 @@ import "./AddEmployeeForm.css";
 
 function AddEmployeeForm({
   onAddingNewEmployee,
+  // onUpdatingNewEmployee,
   setIsAddEmployeeFormOpen,
   editingEmployee,
   setEditingEmployee,
@@ -84,43 +85,43 @@ function AddEmployeeForm({
       <div className="addemployee-form-container">
         <button onClick={() => handleClosebtnClk()}>&times;</button>
         <form onSubmit={handleEmployeeFormSubmit}>
-          <label htmlFor="name" className="login-label">
+          <label htmlFor="name" className="add-form-label">
             Full Name:
           </label>
           <input
             id="name"
             name="name"
             type="text"
-            className="login-input"
+            className="add-form-input"
             value={newEmployee.name}
             onChange={handleChange}
           />
 
-          <label htmlFor="gender" className="login-label">
+          <label htmlFor="gender" className="add-form-label">
             Gender:
           </label>
           <input
             id="gender"
             type="text"
             name="gender"
-            className="login-input"
+            className="add-form-input"
             value={newEmployee.gender}
             onChange={handleChange}
           />
 
-          <label htmlFor="dob" className="login-label">
+          <label htmlFor="dob" className="add-form-label">
             DOB:
           </label>
           <input
             id="dob"
             type="date"
             name="dob"
-            className="login-input"
+            className="add-form-input"
             value={newEmployee.dob}
             onChange={handleChange}
           />
 
-          <label htmlFor="state" className="login-label">
+          <label htmlFor="state" className="add-form-label">
             State
           </label>
           <select
@@ -128,30 +129,37 @@ function AddEmployeeForm({
             name="state"
             value={newEmployee.state}
             onChange={handleChange}
-            className="login-select"
+            className="add-form-select"
           >
+            <option value="null">select</option>
             <option value="West Bengal">West Bengal</option>
+            <option value="Rajasthan">Rajasthan</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Karnataka">Karnataka</option>
             <option value="Maharashtra">Maharastra</option>
             <option value="Telengana">Telengana</option>
           </select>
 
-          <label htmlFor="status" className="login-label">
+          <label htmlFor="status" className="add-form-label">
             Status:
           </label>
-          <input
-            type="checkbox"
+          <select
+            id="status"
             name="status"
-            checked={newEmployee.status}
             className="login-select"
+            value={newEmployee.status}
             onChange={(e) =>
               setNewEmployee((prev) => ({
                 ...prev,
-                status: e.target.checked,
+                status: e.target.value === "true",
               }))
             }
-          />
+          >
+            <option value="true">Active</option>
+            <option value="false">Inactive</option>
+          </select>
 
-          <button type="submit" className="loginbtn">
+          <button type="submit" className="add-employee-btn">
             {editingEmployee ? "Edit" : "Add"} Employee
           </button>
         </form>

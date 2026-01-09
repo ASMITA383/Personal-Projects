@@ -1,0 +1,100 @@
+.addemployee-form-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 520px;
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 16px;
+  z-index: 1001;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: slideDown 0.3s ease;
+}
+
+.addemployee-form-container button:first-child {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #444;
+}
+
+.addemployee-form-container button:first-child:hover {
+  color: #e74c3c;
+}
+
+.addemployee-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-form-label {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 6px;
+  color: #2c3e50;
+}
+
+.add-form-input,
+.add-form-select {
+  height: 42px;
+  padding: 8px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-form-input:focus,
+.add-form-select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.add-form-select[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+.add-employee-btn {
+  margin-top: 20px;
+  height: 44px;
+  font-size: 18px;
+  background-color: #2c3e50;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.add-employee-btn:hover {
+  background-color: #1f2d3d;
+  transform: translateY(-1px);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1000;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}

@@ -29,12 +29,12 @@
   display: flex;
   justify-content: flex-start;
   padding-top: 5px;
-  margin: 5px;
+  margin: 10px;
   top: 30px;
   border-radius: 10px;
   font-size: 21px;
-  height: 40px;
-  width: 400px;
+  height: 30px;
+  width: 300px;
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
 }
 .loginbtn {

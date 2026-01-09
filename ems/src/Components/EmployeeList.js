@@ -6,7 +6,6 @@ function EmployeeList({
   onEditEmployee,
   setEditingEmployee,
 }) {
-  const handleEditEmployee = () => {};
   const handleAddEmployeeBtnClk = () => {
     setEditingEmployee(null);
     setIsAddEmployeeFormOpen(true);
