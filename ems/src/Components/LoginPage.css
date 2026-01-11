@@ -24,19 +24,26 @@
 }
 
 .login-label,
-.login-input,
-.login-select {
+.login-input {
   display: flex;
   justify-content: flex-start;
   padding-top: 5px;
   margin: 10px;
   top: 30px;
-  border-radius: 10px;
-  font-size: 21px;
-  height: 30px;
-  width: 300px;
+  border-radius: 5px;
+  height: 35px;
+  width: 350px;
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
 }
+
+.login-label {
+  font-size: 21px;
+}
+
+.login-input {
+  font-size: 18px;
+}
+
 .loginbtn {
   position: relative;
   top: 5px;

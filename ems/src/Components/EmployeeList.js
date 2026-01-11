@@ -1,3 +1,5 @@
+import { useState } from "react";
+import DeleteEmployeeAlert from "./DeleteEmployeeAlert";
 import "./EmployeeList.css";
 function EmployeeList({
   employees,
@@ -6,9 +8,18 @@ function EmployeeList({
   onEditEmployee,
   setEditingEmployee,
 }) {
+  const [isDeleteAlertOpen, setIsDeleteAlertOpen] = useState(false);
+  const [deletingEmployee, setDeletingEmployee] = useState();
+
   const handleAddEmployeeBtnClk = () => {
     setEditingEmployee(null);
     setIsAddEmployeeFormOpen(true);
+  };
+
+  const handleDeleteBtnClk = (employee) => {
+    setIsDeleteAlertOpen(true);
+    setDeletingEmployee(employee);
+    // wantToDelete ? onDeleteEmployee(employee.id) : setIsDeleteAlertOpen(false);
   };
   return (
     <>
@@ -67,7 +78,7 @@ function EmployeeList({
                     </button>
                     <button
                       className="btn delete"
-                      onClick={() => onDeleteEmployee(employee.id)}
+                      onClick={() => handleDeleteBtnClk(employee)}
                     >
                       Delete
                     </button>
@@ -79,6 +90,13 @@ function EmployeeList({
           </tbody>
         </table>
       </div>
+      {isDeleteAlertOpen ? (
+        <DeleteEmployeeAlert
+          onDeleteEmployee={onDeleteEmployee}
+          setIsDeleteAlertOpen={setIsDeleteAlertOpen}
+          deletingEmployee={deletingEmployee}
+        />
+      ) : null}
     </>
   );
 }

@@ -144,7 +144,6 @@ function DashboardPage({ setIsAuthenticated }) {
           editingEmployee={editingEmployee}
           setEditingEmployee={setEditingEmployee}
           onAddingNewEmployee={fetchUpdatedEmployeesData}
-          // onUpdatingNewEmployee={fetchUpdatedEmployeesData}
         />
       ) : null}
     </div>

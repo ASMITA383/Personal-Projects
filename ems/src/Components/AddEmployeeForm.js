@@ -3,7 +3,6 @@ import "./AddEmployeeForm.css";
 
 function AddEmployeeForm({
   onAddingNewEmployee,
-  // onUpdatingNewEmployee,
   setIsAddEmployeeFormOpen,
   editingEmployee,
   setEditingEmployee,
@@ -62,6 +61,7 @@ function AddEmployeeForm({
         .then((res) => res.json())
         .catch((err) => console.error(err));
       onAddingNewEmployee(newEmployee);
+      console.log(newEmployee);
     }
 
     setNewEmployee({
