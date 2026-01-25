@@ -14,9 +14,10 @@
 
 **How to Run the Project**---
 **Prerequisite**--- User need to install **Node.js** and **Spring Boot** application and Database Management tool(e.g. MYSQL Workbench) in the system.
+
 1. There are two files in the code
-      1. Frontend --- ems
-      2. Backend --- spring-boot-data-jpa-mysql-master
+   1. Frontend --- ems
+   2. Backend --- spring-boot-data-jpa-mysql-master
 2. First, need to run spring-boot-data-jpa-mysql-master project through Spring Boot application along with database management tool.
-3. Once Node.js installed and backend setup done, need to run ems in the code editor with command "npm start" as all the node dependencies are already present in the folder. Application will start running on the browser and fetch the data from backend.
-4. Must mention, always check the local port--- http://localhost:3000/ or you can configure the local port in the backend project. 
+3. Once Node.js installed and backend setup done, open ems project in the code editor and install the node_modules with command "npm install" as all the dependencies are already listed in package.json and run the project with command "npm start". Application will start running on the browser and fetch the data from backend.
+4. Must mention, always check the local port--- http://localhost:3000/ or you can configure the local port in the backend project.
